@@ -17,16 +17,16 @@ export function AboutSection() {
         fr: "Développeur Web Senior",
       },
       company: {
-        ar: "شركة التقنيات المتقدمة",
-        fr: "Technologies Avancées Inc.",
+        ar: "شركة INC ",
+        fr: "Technologies  INC.",
       },
       period: {
         ar: "2021 - الحاضر",
         fr: "2021 - Présent",
       },
       description: {
-        ar: "قيادة فريق تطوير لإنشاء تطبيقات ويب متقدمة باستخدام React و Node.js",
-        fr: "Direction d'équipe de développement pour créer des applications web avancées avec React et Node.js",
+        ar: "مطور في فريق تطوير لإنشاء تطبيقات ويب متقدمة باستخدام React و Node.js",
+        fr: "dév d'équipe de développement pour créer des applications web avancées avec React et Node.js",
       },
     },
     {
@@ -53,8 +53,8 @@ export function AboutSection() {
         fr: "Développeur Frontend",
       },
       company: {
-        ar: "شركة الحلول الذكية",
-        fr: "Solutions Intelligentes SARL",
+        ar: "  الحلول الذكية",
+        fr: "Solutions Intelligentes  ",
       },
       period: {
         ar: "2018 - 2019",
@@ -76,11 +76,11 @@ export function AboutSection() {
 
   const personalInfo = {
     location: {
-      ar: "ليل   فرنسا  ",
+      ar: "ليل - فرنسا  ",
       fr: "Lille,   France",
     },
-    email: "office@mulla-web.corgom",
-    phone: "+33658899254      ",
+    email: "office@mulla-web.org",
+    phone: "0033658899254      ",
     linkedin: "https://www.linkedin.com/in/omulla/",
     github: "https://github.com/Omar086-star",
   }

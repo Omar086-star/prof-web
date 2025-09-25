@@ -9,8 +9,8 @@ export function StructuredData() {
     url: "https://portfolio-developer.vercel.app",
     image: "https://portfolio-developer.vercel.app/images/developer-photo.jpg",
     sameAs: [
-      "https://github.com/webdeveloper",
-      "https://linkedin.com/in/webdeveloper",
+      "https://github.com/Omar086-star",
+      "https://www.linkedin.com/in/omulla/",
       "https://twitter.com/webdeveloper",
     ],
     knowsAbout: [
