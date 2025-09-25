@@ -76,13 +76,13 @@ export function AboutSection() {
 
   const personalInfo = {
     location: {
-      ar: "الرياض، المملكة العربية السعودية",
-      fr: "Riyadh, Arabie Saoudite",
+      ar: "ليل   فرنسا  ",
+      fr: "Lille,   France",
     },
-    email: "developer@example.com",
-    phone: "+966 50 123 4567",
-    linkedin: "linkedin.com/in/developer",
-    github: "github.com/developer",
+    email: "office@mulla-web.corgom",
+    phone: "+33658899254      ",
+    linkedin: "https://www.linkedin.com/in/omulla/",
+    github: "https://github.com/Omar086-star",
   }
 
   return (
@@ -112,7 +112,7 @@ export function AboutSection() {
                     />
                   </div>
                   <h3 className="text-xl font-semibold text-foreground mb-2">
-                    {isRTL ? "أحمد محمد" : "Ahmed Mohammed"}
+                    {isRTL ? "عمر ملا" : "Omar MULLA"}
                   </h3>
                   <p className="text-secondary font-medium">{t.heroTitle}</p>
                 </div>

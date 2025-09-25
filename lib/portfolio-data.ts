@@ -27,7 +27,7 @@ export const projects: Project[] = [
       ar: "تطوير الواجهة الخلفية لموقع تقييم الكتب مع إدارة الكتب والتقييمات باستخدام Express وMongoDB",
       fr: "Développement back-end d'un site de notation de livres avec gestion des livres et notes, utilisant Express et MongoDB",
     },
-    image: "/images/projects/sham.png",
+    image: "/images/projects/OIP.webp",
     technologies: ["Node.js", "Express", "MongoDB", "Mongoose", "JWT"],
     category: "fullstack",
     githubUrl: "https://github.com/Omar086-star/mon-vieux",

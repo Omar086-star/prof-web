@@ -137,8 +137,8 @@ export function AITranslateButton() {
               ? "استعادة الأصل"
               : "Restaurer"
             : isRTL
-              ? "ترجمة ذكية"
-              : "Traduction IA"}
+              ? "   "
+              : "   "}
       </span>
     </Button>
   )

@@ -159,7 +159,7 @@ values
   'Site de notation de livres',
   'تطوير الواجهة الخلفية لموقع تقييم الكتب مع إدارة الكتب والتقييمات باستخدام Express وMongoDB',
   'Développement du back-end d''un site de notation de livres avec gestion des livres et des notes en utilisant Express et MongoDB',
-  '/images/projects/sham.png',
+  '/images/projects/OIP.webp',
   array['Node.js','Express','MongoDB','Mongoose','JWT'],
   'https://github.com/username/book-rating-backend',
   'https://book-rating-api.vercel.app',

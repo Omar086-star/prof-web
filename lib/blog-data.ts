@@ -41,7 +41,7 @@ export const blogPosts: BlogPost[] = [
       ar: "React 18 يقدم ميزات ثورية جديدة مثل Concurrent Features و Automatic Batching التي تحسن من أداء التطبيقات بشكل كبير. في هذا المقال، سنستكشف هذه الميزات وكيفية استخدامها في مشاريعك القادمة...",
       fr: "React 18 introduit de nouvelles fonctionnalités révolutionnaires comme les Concurrent Features et l'Automatic Batching qui améliorent considérablement les performances des applications. Dans cet article, nous explorerons ces fonctionnalités et comment les utiliser dans vos projets futurs...",
     },
-    image: "/react-18-features-blog.jpg",
+    image: "/images/react-18-features-blog.png",
     category: {
       ar: "تطوير الويب",
       fr: "Développement Web",
@@ -68,7 +68,7 @@ export const blogPosts: BlogPost[] = [
       ar: "TypeScript أصبح أداة أساسية في تطوير JavaScript الحديث. في هذا المقال، سنتعلم أفضل الممارسات لاستخدام TypeScript بفعالية، من تعريف الأنواع إلى استخدام Generic Types...",
       fr: "TypeScript est devenu un outil essentiel dans le développement JavaScript moderne. Dans cet article, nous apprendrons les meilleures pratiques pour utiliser TypeScript efficacement, de la définition des types à l'utilisation des Generic Types...",
     },
-    image: "/typescript-best-practices.jpg",
+    image: "/images/typescript-best-practices.jpg",
     category: {
       ar: "البرمجة",
       fr: "Programmation",
@@ -95,7 +95,7 @@ export const blogPosts: BlogPost[] = [
       ar: "أداء التطبيق هو عامل حاسم في نجاح أي موقع ويب. Next.js يوفر العديد من الأدوات والتقنيات لتحسين الأداء. سنتعلم في هذا المقال كيفية استخدام Image Optimization، Code Splitting، وتقنيات أخرى...",
       fr: "Les performances de l'application sont un facteur crucial dans le succès de tout site web. Next.js fournit de nombreux outils et techniques pour optimiser les performances. Dans cet article, nous apprendrons comment utiliser l'Image Optimization, le Code Splitting et d'autres techniques...",
     },
-    image: "/nextjs-performance-optimization.jpg",
+    image: "/images/nextjs-performance-optimization.jpg",
     category: {
       ar: "تحسين الأداء",
       fr: "Optimisation",
@@ -122,7 +122,7 @@ export const blogPosts: BlogPost[] = [
       ar: "Tailwind CSS هو إطار عمل CSS utility-first يسمح ببناء تصاميم مخصصة بسرعة. في هذا الدليل الشامل، سنتعلم كيفية استخدام Tailwind CSS من الأساسيات إلى التقنيات المتقدمة...",
       fr: "Tailwind CSS est un framework CSS utility-first qui permet de construire rapidement des designs personnalisés. Dans ce guide complet, nous apprendrons comment utiliser Tailwind CSS des bases aux techniques avancées...",
     },
-    image: "/tailwind-css-guide.jpg",
+    image: "/images/project-management-dashboard.png",
     category: {
       ar: "التصميم",
       fr: "Design",
